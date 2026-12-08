@@ -8,7 +8,7 @@ Sistema de control de citas e historiales médicos dentales, diseñado para el C
 *   Historial clínico digital con odontograma.
 *   Generación de reportes básicos.
 
-## ⚠️ Estado del Proyecto: Prototipo 20
+## ⚠️ Estado del Proyecto: Version: 1.0.0
 **Este software se encuentra en fase de desarrollo.** Es una versión temprana, por lo que puede contener errores o funciones incompletas. No se recomienda su uso en entornos de producción sin una validación exhaustiva.
 
 ## 🚀 Instalación
@@ -22,8 +22,7 @@ Para más detalles sobre su uso, consulta el [Manual de Usuario].
 ## 🤝 Cómo Contribuir
 Este proyecto es un trabajo académico. Si deseas reportar un error o sugerir una mejora, por favor, abre un "Issue" en este repositorio.
 
-## 👨‍💻 Autores
-*   **Freites Joseph** 
+## 👨‍💻 Autor
 *   **Hernández Carlos** 
 
 ## 🎓 Contexto Académico
